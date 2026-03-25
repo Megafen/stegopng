@@ -1,0 +1,30 @@
+# Build directories
+/build/
+/out/
+/cmake-build-*/
+
+# CMake intermediate files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# IDE / editor settings
+.vs/
+.vscode/
+.idea/
+
+# Generated binaries and debug symbols
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+*.obj
+*.o
+
+# Qt generated files
+*_autogen/
+*.qm
+*.qrc.depends
